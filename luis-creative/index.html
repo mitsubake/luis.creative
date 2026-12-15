@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Creative — Portofolio</title>
+<link rel="artifact-thumbnail" href="img/thumb.jpg">
+<meta name="claude:search" content="Website portofolio Luis Creative dengan testimoni klien, FAQ dan pop-up chat konsultasi ke WhatsApp, jasa logo 3D, desain grafis, motion poster, video animasi, dan pembuatan website. Menampilkan karya asli untuk Royal Spare Parts (tiga video edukasi animasi 3D) serta Mitsu Bake (feed menu pre-order, last call, feed Natal, dan website pre-order), poster promo dan menu Kongkow Coffee, plus motion poster TikTok Live dan logo animasi chrome untuk DJ Marvel. Bagian hasil memuat analitik TikTok: 632K views dalam 7 hari dan 3,09 juta tayangan Instagram dalam 14 hari. Tampilan hitam dan silver, teks chrome berkilau, cahaya dan kilau bintang bergerak, animasi saat di-scroll, dan daftar harga paket.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0A0A0B;--bg2:#141416;--card:#18181B;--line:#2C2C31;--ink:#F4F4F6;--soft:#A6A6AE;--co:#D9D9DF;--co2:#FFFFFF;--cream:#FFF7E8;--brown:#4A2C17;--red:#B83A2B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Syne',system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,60px);font-weight:700}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.k{color:var(--co)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--co);background:var(--co);color:#15161E;cursor:pointer;font:inherit;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+:focus-visible{outline:3px solid var(--co2);outline-offset:3px}
+
+.chrome{background:linear-gradient(100deg,#7d7a88 0%,#fff 16%,#b8b4c4 30%,#fff 44%,#6c6878 58%,#f1eef8 76%,#9894a6 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite;filter:drop-shadow(0 0 14px rgba(255,255,255,.35)) drop-shadow(0 2px 0 rgba(0,0,0,.9))}
+@keyframes shine{to{background-position:-260% 0}}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;opacity:.45;mix-blend-mode:screen}
+.b1{width:620px;height:620px;background:#5A5A63;left:-180px;top:-120px;animation:dr1 18s ease-in-out infinite}
+.b2{width:520px;height:520px;background:#3A3A42;right:-140px;top:120px;animation:dr2 22s ease-in-out infinite}
+.b3{width:420px;height:420px;background:#2A2A30;left:35%;bottom:-200px;animation:dr1 26s ease-in-out infinite reverse}
+@keyframes dr1{50%{transform:translate(120px,80px) scale(1.15)}}
+@keyframes dr2{50%{transform:translate(-110px,-60px) scale(.9)}}
+.beam{position:absolute;left:-10%;right:-10%;height:3px;background:linear-gradient(90deg,transparent,#c9c9d2 30%,#fff 50%,#c9c9d2 70%,transparent);box-shadow:0 0 22px 6px rgba(255,255,255,.45);opacity:.7;pointer-events:none;animation:bm 5s ease-in-out infinite}
+@keyframes bm{50%{opacity:.25;transform:scaleX(.8)}}
+.spk{position:absolute;color:#fff;pointer-events:none;text-shadow:0 0 12px #fff,0 0 24px #c9c9d2;animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glow{text-shadow:0 0 18px rgba(255,255,255,.45)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.8);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-family:Syne;font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.02em;flex:none;white-space:nowrap}
+.logo img{height:30px;width:auto;display:block}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--soft);font-weight:500}nav ul a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 20px;white-space:nowrap;font-size:15px;flex:none}
+@media(max-width:900px){nav ul{display:none}}
+@media(max-width:600px){.logo img{height:24px}nav .btn .lg{display:none}}
+@media(min-width:601px){nav .btn .sm{display:none}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><img src="img/logo.svg" alt="luis.creative" width="140" height="30"></a>
+<ul><li><a href="#karya">Karya</a></li><li><a href="#harga">Harga</a></li><li><a href="#faq">FAQ</a></li><li><a href="#kontak">Kontak</a></li></ul>
+<a class="btn" href="#kontak"><span class="lg">Ajak kerja sama</span><span class="sm">Kontak</span></a>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:64px 0 40px}
+.hero .wrap{position:relative;z-index:1}.hero h1 .chrome{display:inline-block;position:relative}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--soft);font-size:15px}.proof b{color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;min-height:calc(100svh - 140px)}
+.hero h1{font-size:clamp(38px,5vw,70px);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{display:block}
+.hero h1 .k{font-style:normal}
+.hero .lead{font-size:19px;color:var(--soft);max-width:520px;margin:28px 0 34px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.who{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.who span{font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:7px 16px;color:var(--soft)}
+.stage{position:relative;height:640px}
+.stage>*{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.55);will-change:transform}
+.ph{width:270px;height:560px;left:31%;top:30px;border:8px solid #2A2C36;border-radius:42px;background:#000;animation:fl 7s ease-in-out infinite}
+.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.c1{width:240px;height:300px;left:0;top:250px;transform:rotate(-8deg);animation:fl2 8s ease-in-out infinite}
+.c2{width:200px;height:433px;right:0;top:110px;transform:rotate(7deg);border:6px solid #F4F0E8;animation:fl3 9s ease-in-out infinite}
+.stage img{width:100%;height:100%;object-fit:cover;display:block;font-size:0;background:#111}
+.tagf{position:absolute;z-index:3;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.4);overflow:visible}
+.t1{left:4%;top:150px;background:var(--co);color:#15161E;transform:rotate(-5deg)}
+.t2{right:6%;top:560px;background:var(--ink);color:#15161E;transform:rotate(4deg)}
+.t3{left:45%;top:600px;background:#2A2C36;color:var(--ink)}
+@keyframes fl{50%{transform:translateY(-16px)}}
+@keyframes fl2{50%{transform:rotate(-6deg) translateY(12px)}}
+@keyframes fl3{50%{transform:rotate(9deg) translateY(-14px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0}.stage{height:560px;max-width:520px;width:100%;margin:0 auto}.ph{width:230px;height:480px;left:calc(50% - 115px)}.c1{width:170px;height:212px;top:280px}.c2{width:150px;height:325px}.t1{left:0;top:40px}.t2{right:0;top:455px}.t3{top:515px;left:6%}}
+</style>
+<header class="hero" id="top"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="beam" style="top:38%"></div><div class="beam" style="top:62%;animation-delay:-2.5s"></div><span class="spk" style="left:8%;top:18%;font-size:26px">✦</span><span class="spk" style="left:52%;top:10%;font-size:18px;animation-delay:-1s">✦</span><span class="spk" style="right:6%;top:46%;font-size:30px;animation-delay:-2s">✦</span><span class="spk" style="left:30%;bottom:12%;font-size:20px;animation-delay:-.6s">✦</span><div class="grain"></div><div class="wrap">
+<div>
+<div class="who rv"><span>Logo 3D</span><span>Motion poster</span><span>Video animasi</span><span>Website</span></div>
+<h1 class="rv"><span>Bikin brand‑mu</span><span class="chrome">susah di‑skip.</span></h1>
+<p class="lead rv">3 detik pertama menentukan orang lanjut nonton atau lewat. Aku Luis: logo 3D, motion poster, video animasi, dan website yang bikin orang berhenti, lihat, lalu pesan.</p>
+<div class="cta rv"><a class="btn" href="#karya">Lihat karyaku ↓</a><a class="btn ghost" href="#kontak" data-chat>Konsultasi gratis</a></div>
+<div class="proof rv"><span><b>632K views</b> dalam 7 hari</span><span>Motion poster <b>Rp150rb</b> (promo)</span><span>Website <b>Rp1 jt</b></span><span>Semua selesai <b>1 hari</b></span></div>
+</div>
+<div class="stage" id="stage" aria-label="Kolase karya: motion poster DJ Marvel, poster Kongkow Coffee, dan website Mitsu Bake">
+<div class="c1" data-d="18"><img src="img/kongkow-1.jpg" alt="Poster Promo Beer Bintang Kongkow Coffee" style="object-position:top"></div>
+<div class="ph" data-d="30"><video src="video/marvel-motion-poster.mp4" poster="img/marvel-motion-poster-still.jpg" autoplay muted loop playsinline></video></div>
+<div class="c2" data-d="12"><img src="img/mitsu-web-m1.jpg" alt="Website pre-order Mitsu Bake di HP"></div>
+<p class="tagf t1">Motion poster · DJ Marvel</p>
+<p class="tagf t2">Website · Mitsu Bake</p>
+<p class="tagf t3">632K views · 7 hari</p>
+</div>
+</div></header>
+
+<style>
+.mq{border-block:1px solid var(--line);background:var(--co);color:#15161E;overflow:hidden;white-space:nowrap}
+.mq div{display:inline-flex;gap:40px;padding:16px 0;animation:mq 28s linear infinite;font-family:Syne;font-weight:800;font-size:24px}
+.mq span::after{content:"✦";margin-left:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.kh{padding:90px 0 36px}
+.kh .sec-h{margin-bottom:28px}
+.ktabs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}
+.ktabs::-webkit-scrollbar{display:none}
+.ktabs button{flex:none;width:190px;padding:8px;border-radius:20px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;text-align:start;cursor:pointer;transition:transform .25s,border-color .25s}
+.ktabs button:hover{transform:translateY(-4px)}
+.ktabs img{overflow:hidden;font-size:0;background:#222;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;margin-bottom:10px;filter:grayscale(.6) brightness(.75);transition:filter .3s}
+.ktabs button[aria-selected=true] img,.ktabs button:hover img{filter:none}
+.ktabs b{display:block;font-family:Syne;font-size:16px;padding:0 6px}.ktabs small{display:block;color:var(--soft);font-size:13px;padding:0 6px 4px}
+.khint{color:var(--soft);font-size:14px;margin-top:8px}
+@media(max-width:600px){.ktabs button{width:150px}}
+.ktabs button[aria-selected=true]{border-color:#fff;box-shadow:0 0 0 2px #fff,0 0 24px rgba(255,255,255,.3)}
+.kp[hidden]{display:none}
+.knext{display:flex;justify-content:flex-end;margin-top:36px}
+.knext button{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;opacity:.85}
+</style>
+<section class="kh" id="karya"><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Karya</span><h2>Pilih karya<br>yang mau dilihat.</h2></div><p>Video 3D, motion poster, poster menu, logo, sampai website. Ketuk nama klien untuk melihat hasilnya.</p></div>
+<div class="ktabs" role="tablist" id="ktabs"></div>
+<p class="khint">5 klien · geser dan ketuk untuk melihat karya lainnya</p>
+</div></section>
+<style>
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.sec-h p{color:var(--soft);max-width:460px}
+.lbl{font-weight:700;color:var(--co);margin-bottom:14px;display:block}
+.royal{background:linear-gradient(180deg,var(--bg) 0%,#1D1D21 40%,#121214 100%);padding:100px 0}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.rc{display:flex;flex-direction:column;gap:14px}
+.fr{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.1);transition:transform .4s}
+.fr:hover{transform:translateY(-8px) rotate(-1deg)}
+.fr video,.fr img{width:100%;height:100%;object-fit:cover;display:block}
+.snd{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(6px)}
+.badge{position:absolute;left:12px;top:12px;font-size:13px;font-weight:700;background:var(--co);color:#15161E;padding:5px 12px;border-radius:999px}
+.rc h3{font-size:20px}.rc p{color:var(--soft);font-size:15px;line-height:1.45}
+.did{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.did span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:9px 18px;font-weight:500}
+@media(max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr);max-width:420px;margin:0 auto}}
+</style>
+<section class="royal kp" data-k="royal" id="k-royal" hidden><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Royal Spare Parts</span><h2>Video edukasi animasi 3D<br>untuk bengkel motor.</h2></div>
+<p>Seri video edukasi untuk Royal Spare Parts, dari ide, naskah, sampai animasi 3D. Tiap video mengajak penonton belajar soal motor dulu, baru ditutup dengan promo dari 8 cabang Royal.</p></div>
+<div class="rgrid">
+<div class="rc rv"><div class="fr"><video src="video/royal-rem.mp4" poster="img/royal-rem-still.jpg" muted loop playsinline preload="metadata" data-auto></video><span class="badge">Mitos atau Fakta · 40 dtk</span><button class="snd" aria-label="Nyalakan suara">🔇</button></div><h3>Mitos atau Fakta: Rem</h3><p>Benarkah kampas rem habis pasti bunyi? Dibahas satu per satu, lalu ditutup promo kampas rem.</p></div>
+<div class="rc rv"><div class="fr"><video src="video/royal-merek.mp4" poster="img/royal-merek-still.jpg" muted loop playsinline preload="metadata" data-auto></video><span class="badge">Tips oli · 55 dtk</span><button class="snd" aria-label="Nyalakan suara">🔇</button></div><h3>Oli Ganti Merek</h3><p>Ganti merek oli bikin mesin rusak? Kuncinya spek yang sesuai, ditutup promo kartu service CVT.</p></div>
+<div class="rc rv"><div class="fr"><video src="video/royal-panasin.mp4" poster="img/royal-panasin-still.jpg" muted loop playsinline preload="metadata" data-auto></video><span class="badge">Edukasi motor · Eps 2 · 53 dtk</span><button class="snd" aria-label="Nyalakan suara">🔇</button></div><h3>Panasin Motor, Eps 2</h3><p>Cukup berapa menit panasin motor? Ditutup bonus ganti oli gardan gratis.</p></div>
+</div>
+<div class="did rv"><span>Naskah &amp; hook</span><span>Seri edukasi</span><span>Animasi 3D</span><span>Voice over &amp; SFX</span></div>
+</div></section>
+<style>
+.mp{position:relative;overflow:hidden;background:linear-gradient(180deg,#0A0A0B 0%,#16161A 60%,#0A0A0B 100%);padding:110px 0}.mp .wrap{position:relative;z-index:1}
+.mpw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:56px;align-items:center}
+.mpw .fr{max-width:380px;width:100%;justify-self:center;box-shadow:0 40px 90px rgba(255,255,255,.12)}
+.mpw p{color:var(--soft);max-width:520px;margin-top:18px}
+.lgw{margin-top:70px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center}
+.lgv{position:relative;aspect-ratio:16/9;border-radius:26px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 90px rgba(255,255,255,.1)}
+.lgv video{width:100%;height:100%;object-fit:cover;display:block}
+.lgw h3{font-size:clamp(24px,3vw,34px);margin-bottom:12px}.lgw p{color:var(--soft)}
+@media(max-width:900px){.mpw,.lgw{grid-template-columns:minmax(0,1fr)}.mpw .fr{max-width:340px}}
+</style>
+<section class="mp kp" data-k="marvel" id="k-marvel"><div class="blob b1"></div><div class="blob b2"></div><span class="spk" style="left:6%;top:14%;font-size:24px">✦</span><span class="spk" style="right:10%;bottom:12%;font-size:28px;animation-delay:-1.4s">✦</span><div class="wrap mpw">
+<div class="rv"><span class="lbl">DJ Marvel</span><h2>Motion poster &amp;<br>logo animasi.</h2>
+<p>Poster bergerak untuk promo TikTok Live DJ Marvel: foto dipotong rapi dari latarnya, efek visual yang ikut irama lagu, warna silver chrome, dan logo yang berputar. Siap tayang di TikTok, Reels, dan Story.</p>
+<div class="did"><span>Motion poster 9:16</span><span>Logo 3D chrome</span><span>Logo animasi</span><span>Efek sesuai beat</span></div>
+<p style="margin-top:26px;border-left:3px solid #fff;padding-left:16px;color:var(--ink)">“Desainnya keren, animasinya menarik, dan sesuai dengan yang diharapkan.”<br><small style="color:var(--soft)">DJ Marvel, lewat WhatsApp · <a href="#testimoni">baca lengkap</a></small></p></div>
+<div class="fr rv"><video src="video/marvel-motion-poster.mp4" poster="img/marvel-motion-poster-still.jpg" muted loop playsinline preload="metadata" data-auto></video><span class="badge">Motion poster · 15 dtk</span><button class="snd" aria-label="Nyalakan suara">🔇</button></div>
+</div>
+<div class="wrap lgw rv"><div class="lgv"><video src="video/marvel-logo-animasi.mp4" poster="img/marvel-logo-still.jpg" muted loop playsinline preload="metadata" data-auto aria-label="Logo animasi DJ Marvel"></video><span class="badge">Logo animasi · 10 dtk</span></div>
+<div><h3>Logo animasi DJ Marvel</h3><p>Logo gothic dengan mahkota dan ornamen kawat berduri, dibuat 3D chrome lalu dianimasikan dengan kilau cahaya. Bisa dipakai untuk intro video, pembuka live, atau watermark.</p></div></div>
+</section>
+<style>
+.mitsu{background:var(--cream);color:var(--brown);padding:110px 0}
+.mitsu .lbl{color:var(--red)}.mitsu .sec-h p{color:#6B4A33}
+.mitsu h3{font-size:clamp(24px,3vw,34px);margin:70px 0 10px}
+.mitsu .sub{color:#6B4A33;margin-bottom:24px;max-width:640px}
+.car{position:relative}
+.strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:30px}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:none;height:min(600px,100vw);aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;display:block;border-radius:18px;box-shadow:0 24px 50px rgba(74,44,23,.25)}
+.cnav{display:flex;gap:10px;margin-top:18px;align-items:center}
+.cnav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--brown);background:transparent;color:var(--brown);font-size:20px;cursor:pointer}
+.cnav span{margin-left:8px;font-weight:500}
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.feed img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block;box-shadow:0 18px 40px rgba(74,44,23,.18);transition:transform .4s}
+.feed img:hover{transform:scale(1.03) rotate(1deg)}
+.web{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+.br{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(74,44,23,.25)}
+.br i{display:flex;gap:7px;padding:12px 16px;background:#EFE6D6}.br i b{width:11px;height:11px;border-radius:50%;background:#CDBFA8}
+.br img{width:100%;display:block}
+.phs{display:flex;gap:14px;justify-content:center}
+.phs img{width:31%;border-radius:20px;border:5px solid var(--brown);display:block}
+.phs img:nth-child(2){transform:translateY(-28px)}
+.live{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.mitsu .btn{background:var(--red);border-color:var(--red);color:var(--cream)}
+@media(max-width:900px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}.web{grid-template-columns:1fr}}
+</style>
+<section class="mitsu kp" data-k="mitsu" id="k-mitsu" hidden><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Mitsu Bake</span><h2>Dari nama brand<br>sampai website order.</h2></div>
+<p>Bakery rumahan dengan sistem pre-order. Aku bangun nama, logo, gaya visual Jepang, konten Instagram, dan website tempat pelanggan memesan.</p></div>
+
+<h3 class="rv">Konten pre-order</h3>
+<p class="sub rv">Menu pre-order lengkap dengan harga dan promo, lalu pengumuman last call sebelum PO ditutup.</p>
+<div class="car rv"><div class="strip" id="strip"></div>
+<div class="cnav"><button id="prev" aria-label="Slide sebelumnya">←</button><button id="next" aria-label="Slide berikutnya">→</button><span id="cpos">1 / 2</span></div></div>
+
+<h3 class="rv">Feed pendukung</h3>
+<div class="feed rv" id="feed"></div>
+
+<h3 class="rv">Website pre-order</h3>
+<p class="sub rv">Menu, keranjang, form pemesanan, aturan PO, dan tombol langsung ke WhatsApp admin.</p>
+<div class="web rv">
+<div class="br"><i><b></b><b></b><b></b></i><img src="img/mitsu-web-desktop.jpg" alt="Tampilan desktop website pre-order Mitsu Bake" loading="lazy"></div>
+<div class="phs"><img src="img/mitsu-web-m1.jpg" alt="Halaman depan website Mitsu Bake di HP" loading="lazy"><img src="img/mitsu-web-m2.jpg" alt="Menu dan tombol tambah di website Mitsu Bake" loading="lazy"><img src="img/mitsu-web-m3.jpg" alt="Form pre-order website Mitsu Bake" loading="lazy"></div>
+</div>
+<div class="live rv"><a class="btn" href="https://mitsubake.github.io/Mitsubake.house">Buka website live ↗</a><span>mitsubake.github.io/Mitsubake.house</span></div>
+</div></section>
+<style>
+.kong{background:linear-gradient(180deg,#1A120C 0%,#0A0A0B 100%);padding:90px 0}
+.kg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.kg img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.5);transition:transform .35s}
+.kg img:hover{transform:translateY(-6px) rotate(-1deg)}
+@media(max-width:700px){.kg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.kg::-webkit-scrollbar{display:none}.kg img{flex:none;width:72%;scroll-snap-align:start}}
+</style>
+<section class="kong kp" data-k="kongkow" id="k-kongkow" hidden><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Kongkow Coffee</span><h2>Poster promo &amp;<br>menu untuk kafe.</h2></div><p>Poster promo dan menu untuk Kongkow Coffee: foto produk yang menggugah selera, harga yang jelas, dan warna berbeda untuk tiap menu.</p></div>
+<div class="kg rv"><img src="img/kongkow-1.jpg" alt="Poster Promo Beer Bintang Kongkow Coffee, harga 150.000, promo terbatas" loading="lazy"><img src="img/kongkow-2.jpg" alt="Poster Juice Menu Kongkow Coffee: orange, avocado, dan dragon fruit juice" loading="lazy"><img src="img/kongkow-3.jpg" alt="Poster Food Menu Kongkow Coffee: mie, nasi goreng, dan indomie rumahan dengan harga" loading="lazy"></div>
+<div class="did rv"><span>Poster promo</span><span>Desain menu</span><span>Foto produk</span><span>Format story 9:16</span></div>
+</div></section>
+<style>
+.gal{padding:90px 0 100px}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.gg figure{margin:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000;transition:transform .35s}
+.gg figure:hover{transform:translateY(-6px)}
+.gg img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block}
+.gg figure.lt img{background:#fff}
+.gg figcaption{padding:16px 20px;background:var(--bg2)}.gg figcaption b{display:block;font-family:Syne;font-size:19px}.gg figcaption span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.gg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="gal kp" data-k="logo" id="k-logo" hidden><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Galeri logo</span><h2>Logo yang<br>sudah kubuat.</h2></div><p>Dari gaya chrome yang garang untuk DJ sampai logo hangat untuk bakery. Gayanya mengikuti karakter brand-mu.</p></div>
+<div class="gg">
+<figure class="rv"><img src="img/logo-marvel.jpg" alt="Logo MARVEL: huruf gothic chrome perak dengan mahkota, kawat berduri, dan kilau bintang di latar hitam" loading="lazy"><figcaption><b>DJ Marvel</b><span>Logo 3D chrome · ada versi animasi</span></figcaption></figure>
+<figure class="rv lt"><img src="img/logo-mitsu.jpg" alt="Logo Mitsu Bake: ikon kotak merah berhuruf Jepang, tulisan Mitsu cokelat, BAKE, dan tagline From our oven to your heart" loading="lazy"><figcaption><b>Mitsu Bake</b><span>Logo &amp; identitas bakery bergaya Jepang</span></figcaption></figure>
+</div></div></section>
+<style>
+.res{padding:90px 0;background:#121214}
+.rg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:22px}
+.rk img{width:120px;aspect-ratio:9/16;object-fit:cover;object-position:top;overflow:hidden;font-size:0;border-radius:14px;display:block;border:3px solid #2A2A30;background:#000}
+.rk small{color:var(--soft);font-size:13px;font-weight:700}
+.big{font-family:Syne;font-weight:800;font-size:clamp(48px,6vw,80px);line-height:1;margin:6px 0;background:linear-gradient(100deg,#7d7a88 0%,#fff 16%,#b8b4c4 30%,#fff 44%,#6c6878 58%,#f1eef8 76%,#9894a6 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite;filter:drop-shadow(0 0 16px rgba(255,255,255,.3))}
+.rk p{color:var(--soft);font-size:15px}.rk .big{font-size:clamp(44px,6vw,72px);color:transparent}.rk p b{color:var(--ink)}
+@media(max-width:800px){.rg{grid-template-columns:minmax(0,1fr)}.rk{grid-template-columns:90px minmax(0,1fr)}.rk img{width:90px}}
+</style>
+<section class="res"><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Hasil nyata</span><h2>Angka, bukan janji.</h2></div><p>Diambil langsung dari dasbor analitik, lengkap dengan screenshot-nya.</p></div>
+<div class="rg">
+<div class="rk rv"><img src="img/analytics.jpg" alt="Tangkapan layar analitik TikTok 6–12 Desember: 632K post views, 3K profile views, 24,5K likes, 436 komentar, 1,3K shares" loading="lazy"><div><small>TikTok · 6–12 Des 2026</small><p class="big">632K</p><p>views dalam <b>7 hari</b> · 24,5K likes · 1,3K shares · 436 komentar</p></div></div>
+<div class="rk rv"><img src="img/tiktok-14hari.jpg" alt="Tangkapan layar dasbor Instagram 30 Nov–13 Des: 3.092.192 tayangan, 41.267 pengikut, pengikut bersih +319" loading="lazy"><div><small>Instagram · 30 Nov–13 Des 2026</small><p class="big">3,09 jt</p><p>tayangan dalam <b>14 hari</b> · 41,3K pengikut · +319 pengikut bersih</p></div></div>
+</div></div></section>
+<style>
+.tst{padding:80px 0;border-top:1px solid var(--line)}
+.tst .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center}
+.tst blockquote{margin:0;font-family:Syne;font-weight:700;font-size:clamp(24px,3.2vw,40px);line-height:1.2}
+.tst blockquote::before{content:"\201C";display:block;font-size:90px;line-height:.6;color:var(--co);margin-bottom:10px}
+.tst cite{display:block;margin-top:26px;font-style:normal;color:var(--soft)}.tst cite b{color:var(--ink)}
+.tst figure{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5);transform:rotate(2deg)}
+.tst figure img{width:100%;display:block}
+.tst figcaption{padding:10px 16px;font-size:13px;color:var(--soft);background:#141416}
+@media(max-width:900px){.tst .wrap{grid-template-columns:minmax(0,1fr)}.tst blockquote{font-size:22px}}
+</style>
+<section class="tst" id="testimoni"><div class="wrap">
+<div class="rv"><span class="lbl">Kata klien</span>
+<blockquote>Puas banget dengan hasil motion poster dari Luis Creative. Desainnya keren, animasinya menarik, dan sesuai dengan yang diharapkan. Poster jadi terlihat lebih hidup dan enak dilihat. Terima kasih Luis Creative, sukses selalu</blockquote>
+<cite><b>DJ Marvel</b> · klien motion poster &amp; logo animasi</cite></div>
+<figure class="rv"><img src="img/testi-marvel.jpg" alt="Tangkapan layar pesan WhatsApp dari DJ Marvel berisi testimoni di atas" loading="lazy"><figcaption>Pesan asli lewat WhatsApp, 15 Des 2026</figcaption></figure>
+</div></section>
+<style>
+.price{background:var(--bg2);padding:110px 0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.tabs button{min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);font:inherit;font-weight:700;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#15161E;border-color:var(--ink)}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tr{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column;gap:10px}
+.tr.pop{background:var(--co);color:#15161E;border-color:var(--co)}
+.tr .nm{font-weight:700}
+.tr .pr{font-family:Syne;font-weight:800;font-size:clamp(30px,3vw,42px);line-height:1.05;white-space:nowrap}
+.tr .pr s{display:block;font-size:.45em;font-weight:600;opacity:.55;line-height:1.3}
+.tr .pr{white-space:normal!important;overflow-wrap:anywhere}
+.promo{align-self:flex-start;font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;background:linear-gradient(115deg,#9a9aa3,#fff 45%,#c4c4cc);color:#0A0A0B;box-shadow:0 0 18px rgba(255,255,255,.35)}
+.tr.pop .promo{background:#0A0A0B;color:#fff}
+.tr .per{opacity:.75;font-size:15px}
+.tr ul{margin:10px 0 0;padding-left:20px}
+.tr:not(.pop) ul{color:var(--soft)}
+.note{color:var(--soft);font-size:14px;margin-top:22px}
+.tiers.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin-inline:auto}
+.tiers.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tiers.one{grid-template-columns:minmax(0,640px);justify-content:center}
+@media(min-width:601px){.tiers.one ul{columns:2;column-gap:32px}.tiers.one li{break-inside:avoid;margin-bottom:6px}}
+@media(max-width:900px){.tiers{grid-template-columns:1fr}}
+</style>
+<section class="price" id="harga"><div class="wrap">
+<div class="sec-h rv"><div><span class="lbl">Harga</span><h2>Paket yang pas<br>buat UMKM.</h2></div><p>Desain satuan, video, motion poster, sampai website order. Harga jelas di depan.</p></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="tiers" id="tiers"></div>
+<p class="note"><b style="color:var(--ink)">Promo sampai 31 Desember 2026:</b> diskon Rp50rb untuk Logo 3D dan Motion poster. Harga bisa disesuaikan dengan kebutuhan. Website belum termasuk domain.</p>
+</div></section>
+
+<style>
+.ct{padding:120px 0;background:linear-gradient(115deg,#8E8E97 0%,#F4F4F7 28%,#B4B4BC 48%,#FFFFFF 66%,#8A8A93 100%);color:#15161E}
+.ct h2{font-size:clamp(34px,7vw,92px);font-weight:800}
+.ct p.l{font-size:19px;max-width:560px;margin:24px 0 44px}
+.cl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cl a{display:block;text-decoration:none;background:#15161E;color:var(--ink);border-radius:22px;padding:26px 28px;transition:transform .2s}.cl a:hover{transform:translateY(-4px)}.cl a:focus-visible{outline:3px solid #15161E;outline-offset:3px}
+.cl small{display:block;color:var(--co);font-weight:700;font-size:14px;margin-bottom:6px}
+.cl span{font-size:20px;font-weight:500;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:800px){.cl{grid-template-columns:1fr}}
+footer{padding:30px 0;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<style>
+.faq{padding:110px 0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:48px;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-family:Syne;font-weight:700;font-size:20px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:28px;line-height:1;color:var(--co);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--soft);padding:0 0 22px;max-width:640px}
+@media(max-width:900px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="faq" id="faq"><div class="wrap">
+<div class="rv"><span class="lbl">FAQ</span><h2>Yang sering<br>ditanyakan.</h2></div>
+<div class="rv" id="faql"></div>
+</div></section>
+<section class="ct" id="kontak"><div class="wrap">
+<h2 class="rv">Brand berikutnya<br>yang bersinar? Punyamu.</h2>
+<p class="l rv">Konsultasi pertama gratis. Ceritakan brand-mu, sisanya biar aku yang urus.</p>
+<p class="rv" style="margin:-20px 0 36px"><a class="btn" href="#kontak" data-chat style="background:#0A0A0B;color:#fff;border-color:#0A0A0B">Mulai konsultasi gratis</a></p>
+<div class="cl rv"><a href="https://wa.me/6281520995988"><small>WhatsApp</small><span>0815-2099-5988</span></a><a href="https://instagram.com/luisgrciaa_"><small>Instagram</small><span>@luisgrciaa_</span></a><a href="mailto:wxnezx06@gmail.com"><small>Email</small><span>wxnezx06@gmail.com</span></a></div>
+</div></section>
+<style>
+.mus{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(10,10,11,.75);backdrop-filter:blur(10px);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mus i{display:flex;align-items:flex-end;gap:3px;height:16px;width:18px}
+.mus i b{flex:1;background:var(--co);border-radius:2px;height:30%}
+.mus.on i b{animation:eq .9s ease-in-out infinite}.mus.on i b:nth-child(2){animation-delay:-.3s}.mus.on i b:nth-child(3){animation-delay:-.6s}
+@keyframes eq{50%{height:100%}}
+</style>
+<button class="mus" id="mus" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b></i><span>Putar musik</span></button>
+<audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio>
+<style>
+.cw{position:fixed;right:16px;bottom:16px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.cbtn{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 16px;border-radius:999px;border:0;background:linear-gradient(115deg,#9a9aa3,#fff 40%,#c4c4cc 70%,#fff);color:#0A0A0B;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 22px rgba(255,255,255,.25)}
+.cbtn svg{flex:none}
+.tease{max-width:240px;background:#fff;color:#0A0A0B;border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.5);cursor:pointer;animation:pop .4s ease}
+.cp{width:min(380px,calc(100vw - 32px));height:min(560px,calc(100svh - 110px));display:flex;flex-direction:column;background:#111113;border:1px solid #2C2C31;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.7);animation:pop .3s ease}
+.cp[hidden],.tease[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}}
+.ch{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#18181B;border-bottom:1px solid #2C2C31}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8a8a93,#fff 50%,#9a9aa3);color:#0A0A0B;font-family:Syne;font-weight:800}
+.ch b{display:block;font-size:16px}.ch small{color:var(--soft);font-size:13px}
+.ch button{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.cm{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.mg{max-width:85%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
+.mg.bot{background:#222226;align-self:flex-start;border-bottom-left-radius:4px}
+.mg.me{background:#E9E9EE;color:#0A0A0B;align-self:flex-end;border-bottom-right-radius:4px}
+.typ{display:flex;gap:4px;padding:14px}.typ i{width:7px;height:7px;border-radius:50%;background:var(--soft);animation:eq2 1s infinite}.typ i:nth-child(2){animation-delay:.15s}.typ i:nth-child(3){animation-delay:.3s}
+@keyframes eq2{50%{opacity:.2;transform:translateY(-3px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-end;justify-content:flex-end}
+.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #3a3a40;background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.chips button:hover{border-color:#fff}
+.wa{align-self:stretch;display:flex;justify-content:center;align-items:center;gap:8px;min-height:50px;border-radius:14px;background:#25D366;color:#06210F;font-weight:800;text-decoration:none}
+.cf{display:flex;gap:8px;padding:12px;border-top:1px solid #2C2C31;background:#18181B}
+.cf input{flex:1;min-height:46px;border-radius:999px;border:1px solid #3a3a40;background:#0A0A0B;color:var(--ink);padding:0 16px;font:inherit;font-size:16px}
+.cf button{min-width:46px;min-height:46px;border-radius:50%;border:0;background:#E9E9EE;color:#0A0A0B;font-size:18px;font-weight:800;cursor:pointer}
+.cf[hidden]{display:none}
+@media(max-width:600px){.cbtn span{display:none}.cbtn{padding:0 16px}.mus span{display:none}.mus{padding:0 14px}}
+</style>
+<div class="cw" id="cw">
+<div class="cp" id="cp" role="dialog" aria-label="Chat konsultasi dengan Luis" hidden>
+<div class="ch"><div class="av">LC</div><div><b>Luis · Luis Creative</b><small>Konsultasi gratis lewat WhatsApp</small></div><button id="cx" aria-label="Tutup chat">×</button></div>
+<div class="cm" id="cm" aria-live="polite"></div>
+<form class="cf" id="cf" hidden><input id="ci" autocomplete="off" aria-label="Ketik jawaban"><button aria-label="Kirim">➤</button></form>
+</div>
+<p class="tease" id="tease" hidden>Halo! Mau konsultasi gratis soal brand-mu? Chat aku di sini.</p>
+<button class="cbtn" id="cbtn" aria-expanded="false" aria-controls="cp"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg><span>Konsultasi gratis</span></button>
+</div>
+<style>
+.gft{position:fixed;left:16px;bottom:80px;z-index:65;display:flex;align-items:center;gap:10px}
+.gft[hidden],.gm[hidden]{display:none}
+#gopen{position:relative;width:72px;height:72px;border:0;background:none;padding:0;cursor:pointer;animation:hop 1.8s ease-in-out infinite;filter:drop-shadow(0 0 14px rgba(255,255,255,.45)) drop-shadow(0 10px 16px rgba(0,0,0,.6))}
+.gft p{background:#fff;color:#0A0A0B;font-size:14px;font-weight:800;padding:8px 14px;border-radius:16px 16px 16px 4px;box-shadow:0 10px 24px rgba(0,0,0,.5);margin:0}
+.gx{width:32px;height:32px;border-radius:50%;background:rgba(10,10,11,.8);color:#fff;font-size:18px;border:1px solid #444;cursor:pointer}
+@media(max-width:600px){.gft p{display:none}}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(0)}20%{transform:translateY(-12px) rotate(-8deg)}40%{transform:translateY(0) rotate(6deg)}55%{transform:rotate(-4deg)}70%{transform:rotate(0)}}
+.gm{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(60,60,70,.75),rgba(0,0,0,.9));backdrop-filter:blur(6px);padding:16px}
+.gc{position:relative;width:min(380px,100%);background:linear-gradient(180deg,#1b1b1f,#0e0e10);border:1px solid #33333a;border-radius:30px;padding:26px 22px 22px;text-align:center;overflow:hidden;box-shadow:0 0 60px rgba(255,255,255,.08),0 30px 90px rgba(0,0,0,.7)}
+.gc::before{content:"";position:absolute;left:50%;top:150px;width:520px;height:520px;margin:-260px 0 0 -260px;background:repeating-conic-gradient(rgba(255,255,255,.09) 0 10deg,transparent 10deg 20deg);border-radius:50%;animation:spin 14s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.snow{position:absolute;top:-10px;color:#fff;opacity:.7;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(560px) rotate(200deg)}}
+.gstage{position:relative;height:270px;cursor:pointer}
+.gwrap{position:absolute;left:50%;bottom:6px;width:200px;margin-left:-100px;height:190px;animation:shake 1.4s ease-in-out infinite}
+.gc.open .gwrap{animation:none}
+@keyframes shake{0%,60%,100%{transform:rotate(0)}66%{transform:rotate(-5deg)}72%{transform:rotate(5deg)}78%{transform:rotate(-3deg)}84%{transform:rotate(2deg)}}
+.gbx{position:absolute;left:10px;bottom:0;width:180px}
+.glid{position:absolute;left:0;bottom:118px;width:200px;z-index:3;transition:transform .8s cubic-bezier(.3,1.6,.5,1),opacity .8s}
+.gc.open .glid{transform:translate(90px,-190px) rotate(40deg);opacity:0}
+.gcat{position:absolute;left:50%;bottom:60px;width:190px;height:190px;margin-left:-95px;border-radius:50%;overflow:hidden;z-index:2;border:4px solid #fff;box-shadow:0 0 0 4px #e0344f,0 0 40px rgba(255,255,255,.5);transform:translateY(120px) scale(.3);opacity:0;transition:transform .8s cubic-bezier(.3,1.5,.5,1) .3s,opacity .3s .3s}
+.gcat video{width:100%;height:100%;object-fit:cover;display:block}
+.gc.open .gcat{transform:translateY(-20px) scale(1);opacity:1}
+.hrt{position:absolute;font-size:26px;color:#ff4d6d;pointer-events:none;animation:up 1.8s ease-out forwards;z-index:4}
+@keyframes up{from{opacity:1;transform:translate(0,0) scale(.6)}to{opacity:0;transform:translate(var(--dx),-180px) scale(1.4) rotate(var(--r))}}
+.mwah{position:absolute;left:50%;top:0;transform:translateX(-50%);font-family:Syne;font-weight:800;font-size:34px;color:#fff;opacity:0;text-shadow:0 0 18px rgba(255,77,109,.9);z-index:5}
+.gc.kiss .mwah{animation:pp 1.4s ease forwards}
+@keyframes pp{20%{opacity:1;transform:translateX(-50%) scale(1.2)}80%{opacity:1}to{opacity:0;transform:translateX(-50%) translateY(-14px)}}
+.gtap{position:relative;color:#fff;font-weight:700;font-size:15px;margin-top:8px;animation:blink 1.2s ease-in-out infinite}.gc.open .gtap{display:none}
+@keyframes blink{50%{opacity:.45}}
+.gmsg{position:relative;opacity:0;max-height:0;overflow:hidden;transform:translateY(10px);transition:opacity .5s 1.4s,transform .5s 1.4s,max-height .6s 1.2s}.gc.open .gmsg{opacity:1;max-height:420px;transform:none}
+.gmsg h3{font-size:24px;margin:6px 0 10px}
+.vch{display:flex;align-items:center;gap:14px;text-align:start;margin:0 auto 16px;padding:14px 16px;border-radius:18px;background:linear-gradient(115deg,#8e8e97,#fff 35%,#bdbdc5 65%,#fff);color:#0A0A0B;border:2px dashed #0A0A0B;outline:4px solid #fff;outline-offset:-8px}
+.vch b{font-family:Syne;font-size:30px;line-height:1;white-space:nowrap}.vch small{display:block;font-size:13px;font-weight:700}.vch code{font-weight:800;letter-spacing:.06em}
+.gmsg p{color:var(--soft);font-size:14px;margin-bottom:14px}
+.gmsg .btn{width:100%;justify-content:center}
+.gfaq{text-align:start;margin:0 0 14px;border:1px solid #33333a;border-radius:14px;padding:0 14px;background:rgba(255,255,255,.03)}
+.gfaq summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px;color:#fff}
+.gfaq ul{margin:0 0 12px;padding-left:18px;color:var(--soft);font-size:13px;line-height:1.5}
+.gc.open .gmsg{max-height:900px!important}
+.gc{max-height:calc(100svh - 32px);overflow-y:auto}
+.gclose{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:#fff;font-size:24px;cursor:pointer;z-index:6}
+</style>
+<div class="gft" id="gft" hidden><button id="gopen" aria-label="Buka kado Natal"><svg viewBox="0 0 80 80" width="72" height="72"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#b9b9c3"/><stop offset=".7" stop-color="#f4f4f7"/><stop offset="1" stop-color="#8d8d97"/></linearGradient><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a73"/><stop offset="1" stop-color="#b8132f"/></linearGradient></defs><rect x="10" y="34" width="60" height="40" rx="5" fill="url(#gs)"/><rect x="6" y="24" width="68" height="14" rx="4" fill="url(#gs)"/><rect x="35" y="24" width="10" height="50" fill="url(#gr)"/><path d="M40 24c-8-14-24-12-18-2 3 4 12 4 18 2zm0 0c8-14 24-12 18-2-3 4-12 4-18 2z" fill="url(#gr)"/><circle cx="40" cy="23" r="4" fill="#ff8095"/><path d="M66 10l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/></svg></button><p>Ada kado Natal buat kamu!</p><button class="gx" id="gx" aria-label="Sembunyikan tulisan">×</button></div>
+<div class="gm" id="gm" hidden role="dialog" aria-modal="true" aria-label="Kado Natal">
+<div class="gc" id="gc"><button class="gclose" id="gclose" aria-label="Tutup">×</button><div id="snow"></div>
+<div class="gstage" id="gstage" role="button" tabindex="0" aria-label="Buka kado"><span class="mwah">Mwah!</span>
+<div class="gcat"><video id="gvid" src="video/kado-kucing.mp4" playsinline preload="auto" poster="img/kado-kucing.jpg"></video></div>
+<div class="gwrap">
+<svg class="glid" viewBox="0 0 200 60" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#b9b9c3"/><stop offset=".75" stop-color="#f4f4f7"/><stop offset="1" stop-color="#8d8d97"/></linearGradient><linearGradient id="gl2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a73"/><stop offset="1" stop-color="#b8132f"/></linearGradient></defs><rect x="0" y="22" width="200" height="36" rx="7" fill="url(#gl)"/><rect x="90" y="22" width="20" height="36" fill="url(#gl2)"/><path d="M100 24c-16-26-50-22-38-2 6 7 24 7 38 2zm0 0c16-26 50-22 38-2-6 7-24 7-38 2z" fill="url(#gl2)"/><circle cx="100" cy="22" r="8" fill="#ff8095"/></svg>
+<svg class="gbx" viewBox="0 0 180 130" aria-hidden="true"><defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d8d97"/><stop offset=".3" stop-color="#f4f4f7"/><stop offset=".55" stop-color="#b9b9c3"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#9a9aa3"/></linearGradient></defs><rect width="180" height="130" rx="8" fill="url(#gb)"/><rect width="180" height="16" fill="#000" opacity=".18"/><rect x="80" width="20" height="130" fill="url(#gl2)"/><g fill="#fff"><path d="M28 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M150 80l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="130" cy="38" r="3"/><circle cx="45" cy="98" r="2.5"/></g></svg>
+</div></div>
+<p class="gtap">Ketuk kadonya!</p>
+<div class="gmsg"><h3>Selamat Natal!</h3>
+<div class="vch"><b>Rp30rb</b><div><small>VOUCHER POTONGAN</small><small>Kode: <code id="vcode">KADO</code></small></div></div>
+<p>Potongan Rp30rb untuk order di Luis Creative. Klaim lewat chat, kodenya otomatis ikut terkirim.</p>
+<details class="gfaq"><summary>Syarat &amp; cara pakai voucher</summary><ul>
+<li>Berlaku 1 kali, khusus untuk kode ini.</li>
+<li>Minimal order Rp100rb, misalnya 2 desain, video, logo animasi, atau website.</li>
+<li>Tidak bisa digabung dengan promo lain, termasuk promo Rp50rb Logo 3D &amp; Motion poster.</li>
+<li>Berlaku sampai 31 Desember 2026.</li>
+<li>Cara pakai: tekan "Klaim voucher lewat chat", isi data singkat, lalu kirim pesannya di WhatsApp.</li>
+<li>Potongan dihitung dari total harga sebelum DP.</li>
+</ul></details>
+<a class="btn" href="#kontak" data-chat id="gclaim">Klaim voucher lewat chat</a></div>
+</div></div>
+<footer><div class="wrap"><span>© 2026 Luis Creative</span><span>Logo 3D · Desain grafis · Motion poster · Video · Website</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const svc=['Logo 3D','Motion Poster','Video Animasi 3D','Desain Grafis','Pembuatan Website','Branding'];
+$('#mq').innerHTML=[...svc,...svc].map(s=>`<span>${s}</span>`).join('');
+
+const ic='<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E4E4EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">';
+const car=[['img/mitsu-menu-po.jpg','Feed Menu Pre-Order Mitsu Bake dengan foto dan harga enam menu'],['img/mitsu-last-call.jpg','Feed Last Call Mitsu Bake: kuota tinggal sedikit, PO ditutup 14 Desember']];
+$('#strip').innerHTML=car.map(c=>`<img src="${c[0]}" alt="${c[1]}" loading="lazy">`).join('');
+const fa=['Feed HO HO HO','Feed How to trap me','Feed Cheese Cuit','Feed Tangan Santa'];
+$('#feed').innerHTML=fa.map((a,n)=>`<img src="img/mitsu-f${n+1}.jpg" alt="${a} Mitsu Bake" loading="lazy">`).join('');
+
+const strip=$('#strip'),imgs=()=>[...strip.children];
+const pos=()=>{const w=strip.children[0].getBoundingClientRect().width||1;return Math.round(strip.scrollLeft/w)};
+const go=d=>{const i=Math.max(0,Math.min(car.length-1,pos()+d));strip.scrollTo({left:imgs()[i].offsetLeft-strip.offsetLeft,behavior:'smooth'})};
+$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+strip.addEventListener('scroll',()=>{$('#cpos').textContent=`${Math.min(car.length,pos()+1)} / ${car.length}`});
+strip.tabIndex=0;strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+
+const plans={
+ 'Desain & video':[{n:'Desain feed / story',p:'Rp50rb',u:'mulai dari, per desain',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','Carousel Rp70rb','Menu, flyer, banner Rp100rb','Desain custom, bukan template pasaran','Copywriting singkat di desain dibantu','Ukuran pas untuk Instagram, TikTok & WhatsApp','File siap posting (JPG / PNG) resolusi tinggi','Revisi minor 2x','Diskon untuk order 10 desain ke atas']},{n:'Video promo',p:'Rp150rb',u:'mulai dari, Reels ≤ 60 dtk',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','Ide & alur video dibantu','Hook kuat di 3 detik pertama','Edit, teks & SFX','Musik latar & subtitle','Color grading biar warna lebih hidup','Format 9:16 siap Reels & TikTok','Bonus cover / thumbnail video','Animasi 3D: harga sesuai naskah','Revisi minor 2x'],pop:1},{n:'Motion poster',p:'Rp150rb',o:'Rp200rb',promo:1,u:'order pertama · video 9:16',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','Order berikutnya tetap Rp150rb','Poster bergerak 10–15 dtk','Logo & teks dianimasikan','Efek visual yang ikut beat lagu','Musik latar yang pas dengan gerakan','Siap Reels, TikTok, Story & status WA','Bonus versi gambar diam untuk feed','File HD siap upload','Revisi minor 2x','Contoh nyata: motion poster DJ Marvel']}],
+ 'Logo':[{n:'Logo 3D',p:'Rp250rb',o:'Rp300rb',promo:1,u:'per logo',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','2–3 pilihan konsep logo','Gaya 3D chrome yang menonjol','Revisi 2x','Palet warna & font brand','Versi ikon untuk foto profil','Versi terang & gelap','File PNG transparan & JPG resolusi tinggi','Mockup tampilan logo di produk / feed','Hak pakai penuh untuk brand-mu']},{n:'Logo animasi',p:'Rp300rb',u:'per logo · video MP4',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','Logo 3D chrome yang dianimasikan, ±10 dtk','Gerakan 3D & kilau cahaya','File MP4 HD siap pakai','Cocok untuk intro video, opening live & watermark','Revisi 2x','Contoh nyata: logo animasi DJ Marvel']},{n:'Logo 3D + Poster · paket launching',p:'Rp500rb',u:'satu paket',l:['Semua benefit Logo 3D','Poster promo dengan logo barumu','Gratis revisi 3x','Siap dipakai untuk feed, story & status WA','Gaya logo dan poster seragam','Cocok untuk brand baru atau ganti identitas'],pop:1}],
+ 'Website':[{n:'Website UMKM · semua lengkap',p:'Rp1 jt',u:'sekali bayar',l:['Konsultasi gratis di awal','Selesai dalam 1 hari','Desain custom sesuai brand, bukan template pasaran','Halaman beranda, katalog / menu, dan kontak','Katalog produk lengkap dengan foto & harga','Form pesanan yang langsung masuk ke WhatsApp','Tombol WhatsApp, Instagram & TikTok','Lokasi Google Maps & jam buka','Rapi dan cepat di HP maupun desktop','Bisa dibagikan sebagai link-in-bio','Bantu susun teks & deskripsi produk','Revisi 2x sebelum tayang','Panduan singkat cara update harga & menu','Contoh nyata: website Mitsu Bake'],pop:1}]};
+const keys=Object.keys(plans);
+const show=k=>{$('#tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ $('#tiers').classList.toggle('one',plans[k].length==1);$('#tiers').classList.toggle('four',plans[k].length==4);$('#tiers').classList.toggle('two',plans[k].length==2);$('#tiers').innerHTML=plans[k].map(t=>`<div class="tr${t.pop?' pop':''}"><span class="nm">${t.n}</span>${t.promo?'<span class="promo">Promo hemat Rp50rb · s.d. 31 Des</span>':''}<span class="pr">${t.o?`<s>${t.o}</s>`:''}${t.p}</span><span class="per">${t.u}</span><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')};
+$('#tabs').innerHTML=keys.map(k=>`<button role="tab" data-k="${k}">${k}</button>`).join('');
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show(keys[0]);
+
+const faqs=[['Konsultasinya beneran gratis?','Iya. Kamu bisa cerita soal brand dan kebutuhanmu, lalu dapat saran dan penawaran harga. Tidak ada kewajiban order.'],
+['Berapa lama pengerjaannya?','Semua layanan selesai dalam 1 hari: desain, video, motion poster, logo, sampai website. Hitungannya mulai setelah bahan dan DP diterima.'],
+['Cara bayarnya gimana?','Pembayaran lewat transfer BCA. DP 50% di awal sebelum mulai, sisanya setelah hasil final kamu setujui. Order di bawah Rp100rb dibayar lunas di awal. Nomor rekening BCA dikirim lewat WhatsApp saat order.'],
+['Revisi itu yang seperti apa?','Jumlah revisi sesuai paket. Revisi minor misalnya ganti teks, warna, ukuran, atau posisi. Kalau mau ganti konsep total, dihitung sebagai order baru.'],
+['File apa yang aku terima?','File siap pakai resolusi tinggi: JPG / PNG untuk desain, MP4 untuk video, dan PNG transparan untuk logo. Website diserahkan dalam keadaan online.'],
+['Website sudah termasuk domain?','Belum termasuk domain (alamat .com / .id). Kalau mau pakai domain sendiri, aku bantu pasangkan.'],
+['Voucher kado Natal itu apa?','Kado di pojok kiri bawah berisi voucher potongan Rp30rb dengan kode unik. Voucher berlaku 1 kali untuk order minimal Rp100rb sampai 31 Desember 2026, dan tidak bisa digabung dengan promo lain.'],
+['Bisa request di luar paket?','Bisa banget. Ceritakan lewat chat, nanti harganya disesuaikan dengan kebutuhanmu.']];
+$('#faql').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const KT=[['marvel','DJ Marvel','Motion poster & logo animasi','img/marvel-motion-poster-still.jpg'],['royal','Royal Spare Parts','Video edukasi 3D','img/royal-rem-still.jpg'],['mitsu','Mitsu Bake','Brand, feed & website','img/mitsu-f1.jpg'],['kongkow','Kongkow Coffee','Poster promo & menu','img/kongkow-2.jpg'],['logo','Galeri logo','Logo 3D & identitas','img/logo-marvel.jpg']];
+const kps=[...document.querySelectorAll('.kp')];
+$('#ktabs').innerHTML=KT.map(([k,t,d,im])=>`<button role="tab" data-k="${k}" aria-controls="k-${k}"><img src="${im}" alt="" loading="lazy"><b>${t}</b><small>${d}</small></button>`).join('');
+const kshow=(k,scroll)=>{$('#ktabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ kps.forEach(p=>{const on=p.dataset.k===k;p.hidden=!on;if(on)p.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));else p.querySelectorAll('video').forEach(v=>v.pause())});
+ if(scroll)$('#karya').scrollIntoView({behavior:reduce?'auto':'smooth'})};
+$('#ktabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kshow(b.dataset.k,false);b.scrollIntoView({block:'nearest',inline:'center'})}});
+kps.forEach(p=>{const n=KT.findIndex(x=>x[0]===p.dataset.k);const nx=KT[(n+1)%KT.length];const w=document.createElement('div');w.className='wrap knext';w.innerHTML=`<button type="button">Lihat ${nx[1]} →</button>`;w.querySelector('button').onclick=()=>kshow(nx[0],true);p.appendChild(w)});
+kshow('marvel',false);
+
+const count=el=>{const n=+el.dataset.n;if(reduce){el.textContent=n;return}let t0;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.4});
+document.querySelectorAll('video[data-auto]').forEach(v=>vio.observe(v));
+
+const bgm=$('#bgm'),mus=$('#mus'),VOL=.5,LOW=.06;let started=false,userOff=false,raf;
+const fade=t=>{cancelAnimationFrame(raf);const f=()=>{const d=t-bgm.volume;if(Math.abs(d)<.01){bgm.volume=t;return}bgm.volume=Math.min(1,Math.max(0,bgm.volume+d*.12));raf=requestAnimationFrame(f)};f()};
+const loud=()=>[...document.querySelectorAll('video')].some(v=>!v.muted&&!v.paused);
+const duck=()=>fade(loud()?LOW:VOL);
+const ui=()=>{const on=!bgm.paused;mus.classList.toggle('on',on);mus.setAttribute('aria-pressed',on);mus.querySelector('span').textContent=on?'Matikan musik':'Putar musik'};
+const start=()=>{started=true;bgm.volume=loud()?LOW:VOL;bgm.play().then(ui).catch(()=>{started=false;ui()})};
+mus.addEventListener('click',()=>{if(bgm.paused){userOff=false;start()}else{userOff=true;bgm.pause();ui()}});
+const kick=e=>{if(!started&&!userOff&&!(e.target.closest&&e.target.closest('#mus')))start()};
+['pointerdown','touchstart','keydown','click'].forEach(ev=>addEventListener(ev,kick,{capture:true,passive:true}));
+bgm.volume=VOL;bgm.play().then(()=>{started=true;ui()}).catch(()=>{started=false;ui()});
+document.querySelectorAll('video').forEach(v=>['play','pause','volumechange'].forEach(ev=>v.addEventListener(ev,duck)));
+
+const cp=$('#cp'),cm=$('#cm'),cf=$('#cf'),ci=$('#ci'),cbtn=$('#cbtn'),tease=$('#tease');
+const WA='6281520995988',SV=['Logo 3D','Motion poster','Video promo','Desain feed / story','Website','Lainnya'];
+let st=0,ans={},begun=false;
+const add=(t,who)=>{const d=document.createElement('div');d.className='mg '+who;d.textContent=t;cm.appendChild(d);cm.scrollTop=cm.scrollHeight;return d};
+const say=(t,next)=>{const ty=document.createElement('div');ty.className='mg bot typ';ty.innerHTML='<i></i><i></i><i></i>';cm.appendChild(ty);cm.scrollTop=cm.scrollHeight;setTimeout(()=>{ty.remove();add(t,'bot');next&&next()},reduce?0:700)};
+const ask=(ph)=>{cf.hidden=false;ci.placeholder=ph;ci.value='';ci.focus()};
+const chips=(list,fn)=>{cf.hidden=true;const c=document.createElement('div');c.className='chips';list.forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=()=>{c.remove();fn(x)};c.appendChild(b)});cm.appendChild(c);cm.scrollTop=cm.scrollHeight};
+const finish=()=>{cf.hidden=true;
+ const txt=`Halo Luis, saya ${ans.nama} dari ${ans.brand}. Saya mau konsultasi gratis soal ${ans.svc}.`+(ans.detail?`\n\nKebutuhan saya: ${ans.detail}`:'')+(voucher?`\n\nSaya punya voucher kado Natal potongan Rp30rb (kode: ${voucher}).`:'');
+ say(`Siap, ${ans.nama}! Tekan tombol di bawah, pesannya sudah otomatis terisi. Tinggal kirim di WhatsApp ya.`,()=>{
+  const a=document.createElement('a');a.className='wa';a.href=`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;a.target='_blank';a.rel='noopener';a.textContent='Lanjut chat di WhatsApp';cm.appendChild(a);
+  const r=document.createElement('div');r.className='chips';const b=document.createElement('button');b.type='button';b.textContent='Ulangi dari awal';b.onclick=()=>{cm.innerHTML='';ans={};begin()};r.appendChild(b);cm.appendChild(r);cm.scrollTop=cm.scrollHeight})};
+const begin=()=>{st=1;say('Halo! Aku Luis dari Luis Creative. Konsultasi pertama gratis, tanpa kewajiban order.',()=>say('Boleh kenalan dulu, namamu siapa?',()=>ask('Nama kamu')))};
+cf.addEventListener('submit',e=>{e.preventDefault();const v=ci.value.trim();if(!v&&st!==4)return;
+ if(st===1){ans.nama=v.slice(0,60);add(v,'me');st=2;cf.hidden=true;say(`Salam kenal, ${ans.nama}! Nama brand atau usahamu apa?`,()=>ask('Nama brand / usaha'))}
+ else if(st===2){ans.brand=v.slice(0,80);add(v,'me');st=3;cf.hidden=true;say(`Mau konsultasi soal apa untuk ${ans.brand}?`,()=>chips(SV,x=>{ans.svc=x;add(x,'me');st=4;say('Ceritain sedikit kebutuhanmu, misalnya untuk acara apa atau kapan butuhnya. Boleh dilewati.',()=>{ask('Ceritakan singkat (boleh kosong)');})}))}
+ else if(st===4){ans.detail=v.slice(0,400);if(v)add(v,'me');else add('Lewati','me');st=5;finish()}});
+const openC=()=>{cp.hidden=false;tease.hidden=true;cbtn.setAttribute('aria-expanded','true');if(!begun){begun=true;begin()}else if(!cf.hidden)ci.focus()};
+const closeC=()=>{cp.hidden=true;cbtn.setAttribute('aria-expanded','false');cbtn.focus()};
+cbtn.addEventListener('click',()=>cp.hidden?openC():closeC());$('#cx').addEventListener('click',closeC);tease.addEventListener('click',openC);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!cp.hidden)closeC()});
+document.querySelectorAll('[data-chat]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openC()}));
+setTimeout(()=>{if(cp.hidden&&!begun&&gm.hidden)tease.hidden=false},11000);
+
+const gft=$('#gft'),gm=$('#gm'),gc=$('#gc'),gvid=$('#gvid');let gdone=false;
+const LS={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+let voucher=LS.get('kadoKode');
+const mkCode=()=>'KADO-'+Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)]).join('');
+const kode=voucher||mkCode();$('#vcode').textContent=kode;
+const seen=()=>{try{return sessionStorage.getItem('kado')}catch(e){return null}};
+const mark=()=>{try{sessionStorage.setItem('kado','1')}catch(e){}};
+const tip=()=>gft.querySelectorAll('p,.gx').forEach(t=>t.style.display='none');
+if(!voucher)setTimeout(()=>{gft.hidden=false;if(seen())tip();else setTimeout(tip,8000)},2000);
+$('#snow').innerHTML=Array.from({length:14},(_,i)=>`<span class="snow" style="left:${Math.random()*100}%;font-size:${8+Math.random()*10}px;animation-duration:${5+Math.random()*6}s;animation-delay:${-Math.random()*8}s">❄</span>`).join('');
+const hearts=()=>{const st=$('#gstage');for(let i=0;i<10;i++){const h=document.createElement('span');h.className='hrt';h.textContent='♥';h.style.left=(40+Math.random()*20)+'%';h.style.top='35%';h.style.setProperty('--dx',(Math.random()*170-85)+'px');h.style.setProperty('--r',(Math.random()*60-30)+'deg');h.style.animationDelay=(i*.08)+'s';st.appendChild(h);setTimeout(()=>h.remove(),2400)}};
+const openGift=()=>{if(gdone)return;gdone=true;voucher=kode;LS.set('kadoKode',kode);gc.classList.add('open');
+ gvid.currentTime=0;gvid.muted=false;gvid.volume=1;gvid.play().catch(()=>{gvid.muted=true;gvid.play().catch(()=>{})});
+ if(!bgm.paused)fade(LOW);
+ setTimeout(()=>{gc.classList.add('kiss');hearts()},900);setTimeout(hearts,2600)};
+gvid.addEventListener('ended',()=>{if(!bgm.paused)duck()});
+const showGift=()=>{gft.hidden=true;tip();mark();gm.hidden=false;gdone=false;gc.classList.remove('open','kiss');gvid.pause();$('#gstage').focus()};
+const hideGift=()=>{gm.hidden=true;gft.hidden=!!voucher;gvid.pause();if(!bgm.paused)duck()};
+$('#gopen').addEventListener('click',showGift);$('#gx').addEventListener('click',()=>{tip();mark()});
+$('#gstage').addEventListener('click',openGift);$('#gstage').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+$('#gclose').addEventListener('click',hideGift);gm.addEventListener('click',e=>{if(e.target===gm)hideGift()});
+$('#gclaim').addEventListener('click',()=>hideGift());
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!gm.hidden)hideGift()});
+document.querySelectorAll('.snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');v.muted=!v.muted;b.textContent=v.muted?'🔇':'🔊';b.setAttribute('aria-label',v.muted?'Nyalakan suara':'Matikan suara');v.play().catch(()=>{})}));
+
+const stage=$('#stage');
+if(!reduce&&matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;stage.querySelectorAll('[data-d]').forEach(el=>{const d=+el.dataset.d;el.style.translate=`${x*d}px ${y*d}px`})})}
+}
+</script>
+</body>
+</html>
